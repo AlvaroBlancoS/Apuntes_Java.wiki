@@ -330,3 +330,15 @@ Entender cómo funcionan las relaciones entre tablas es clave para:
 
 Esta guía está pensada como documentación base para **proyectos Spring
 Boot profesionales**.
+
+# JPQL
+En vez de usar SQL, se puede usar con JPQL. Nombrar la entidad y sus atributos en java. Es más recomendable
+``` java
+@Modifying
+@Query("""
+    DELETE FROM UserRole ur
+    WHERE ur.user.id = :id
+""")
+void deleteUserRoles(UUID id);
+
+```
