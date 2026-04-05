@@ -1,5 +1,6 @@
 # Index java and Spring Boot
 
+## [Control structures](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/learning/control_structures?tab=readme-ov-file)
 ## [Guía práctica de relaciones JPA en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-pr%C3%A1ctica-de-relaciones-JPA-en-Spring-Boot)
 ## [Dependencias comunes](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Dependencias-comunes-en-Spring-Boot)
 ## [Guía Profesional: Autenticación con JWT en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-Profesional:-Autenticaci%C3%B3n-con-JWT-en-Spring-Boot)
@@ -9,5 +10,9 @@
 - [Guía de Manejo de Errores en Spring Boot nivel básico](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-de-Manejo-de-Errores-en-Spring-Boot-nivel-b%C3%A1sico)
 - [Manejo de Excepciones Personalizadas con Messages Properties](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Manejo-de-Excepciones-Personalizadas-con-Messages-Properties)
 - [Manejo de Excepciones con Enum (Sin Properties)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Manejo-de-Excepciones-con-Enum-(Sin-Properties))
+
+# GUIA VISUAL STUDIO CODE
+
+- [Documentación: Configuración de launch.json y tasks.json en VS Code (Spring Boot Microservicios)](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/feign_client/.vscode)
 
 
