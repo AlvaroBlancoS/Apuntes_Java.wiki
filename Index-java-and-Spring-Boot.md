@@ -10,6 +10,7 @@
 - [Guía de Manejo de Errores en Spring Boot nivel básico](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-de-Manejo-de-Errores-en-Spring-Boot-nivel-b%C3%A1sico)
 - [Manejo de Excepciones Personalizadas con Messages Properties](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Manejo-de-Excepciones-Personalizadas-con-Messages-Properties)
 - [Manejo de Excepciones con Enum (Sin Properties)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Manejo-de-Excepciones-con-Enum-(Sin-Properties))
+- [Manejo Global de Excepciones y Validaciones en Controladores](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Manejo-Global-de-Excepciones-y-Validaciones-en-Controladores)
 
 # GUIA VISUAL STUDIO CODE
 
