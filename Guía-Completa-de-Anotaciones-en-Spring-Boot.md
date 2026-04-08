@@ -306,27 +306,230 @@ Define la ruta base de un controlador o endpoint.
 📌 **Se puede usar en:**
 - Clase → ruta base
 - Método → ruta específica
+Ejemplo:
+``` java
+@RestController
+@RequestMapping("/users")
+public class UserController {
+}
+```
+👉 Todos los endpoints empiezan con /users
+⚙️ **Opciones útiles**
+``` java
+@RequestMapping(
+    value = "/users",
+    method = RequestMethod.GET
+)
+```
+💡 Pero hoy en día se usan las versiones modernas (@GetMapping, etc.)
 
-------------------Está sin terminar---------------------
-####   `@GetMapping`, `@PostMapping`
+####   `@GetMapping`, `@PostMapping`, etc.
+🧠 **¿Qué son?**
+Son atajos de @RequestMapping para cada método HTTP.
+🔑 **Tipos principales**
+<table>
+  <tr>
+    <th>Anotación</th>
+    <th>Método HTTP</th>
+  </tr>
+  <tr>
+    <td>@GetMapping</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td>@PostMapping</td>
+    <td>POST</td>
+  </tr>
+  <tr>
+    <td>@PutMapping</td>
+    <td>PUT</td>
+  </tr>
+  <tr>
+    <td>@DeleteMapping</td>
+    <td>DELETE</td>
+  </tr>
+</table>
+
+Ejemplo
+
+``` java
+@GetMapping("/users")
+public List<UserDto> getUsers() {
+    return List.of();
+}
+
+@PostMapping("/users")
+public UserDto createUser(@RequestBody UserDto dto) {
+    return dto;
+}
+```
+🎯 **Qué hacen**
+- ✔ Definen la URL
+- ✔ Definen el método HTTP
+- ✔ Conectan la petición con tu método Java
+
 ####   `@RequestBody`
+
+🧠 **¿Qué es?**
+Convierte el JSON del body en un objeto Java.
+🔄 **Flujo**
+``` text
+JSON → Java (DTO)
+```
+Ejemplo:
+``` java
+@PostMapping("/users")
+public UserDto create(@RequestBody UserDto dto) {
+    return dto;
+}
+```
+📥 **Request**
+``` JSON
+{
+  "name": "Juan",
+  "email": "juan@email.com"
+}
+```
+👉 Se convierte automáticamente en `UserDto`
+
+⚠️ **Sin esto:**
+- ❌ Spring no sabe leer el JSON
+- ❌ El DTO llega vacío o error
+
 ####   `@PathVariable`
+🧠 **¿Qué es?**
+Obtiene valores de la URL.
+🔄 Ejemplo de URL
+``` text
+GET /users/123
+```
+Ejemplo
+``` java
+@GetMapping("/users/{id}")
+public String getUser(@PathVariable UUID id) {
+    return "User ID: " + id;
+}
+```
+🎯 **Qué hace**
+- ✔ Extrae id desde la URL
+- ✔ Lo convierte al tipo Java automáticamente
+
+⚠️ **Importante**
+El nombre debe coincidir:
+``` java
+@GetMapping("/users/{id}")
+public String get(@PathVariable("id") UUID userId)
+```
 ####   `@RequestParam`
+🧠 **¿Qué es?**
+Obtiene parámetros de la URL (query params).
+🔄 Ejemplo de URL:
+``` text
+GET /users?name=juan
+```
+Ejemplo
+``` java
+@GetMapping("/users")
+public String search(@RequestParam String name) {
+    return "Buscando: " + name;
+}
+```
+⚙️ **Opciones**
+``` java
+@RequestParam(required = false)
+@RequestParam(defaultValue = "admin")
+```
+🎯 **Diferencia clave**
+
+<table>
+  <tr>
+    <th>Tipo</th>
+    <th>Ejemplo</th>
+  </tr>
+  <tr>
+    <td>Path</td>
+    <td>/users/1</td>
+  </tr>
+  <tr>
+    <td>Query</td>
+    <td>/users?name=juan</td>
+  </tr>
+</table>
+
 ####   `@Valid`
 
-### Ejemplo
+🧠 **¿Qué es?**
+Activa la validación automática del DTO.
+👉 Funciona junto con **Jakarta Validation**
 
+🔄 Flujo
+``` text
+Request → DTO → Validación → OK / Error 400
+```
+Ejemplo
+``` java
+@PostMapping("/users")
+public ResponseEntity<?> create(
+    @Valid @RequestBody UserDto dto
+) {
+    return ResponseEntity.ok(dto);
+}
+```
+🎯 **Qué hace**
+✔ Ejecuta anotaciones como:
+- @NotNull
+- @Email
+- @Size
+✔ Si falla:
+👉 Spring devuelve automáticamente **400 Bad Request**
+
+⚠️ **Sin @Valid**
+- ❌ Las validaciones NO se ejecutan
+- ❌ Entran datos inválidos
+🧩 Ejemplo completo (todo junto)
 ``` java
 @RestController
 @RequestMapping("/users")
 public class UserController {
 
     @PostMapping
-    public ResponseEntity<?> create(@Valid @RequestBody UserDto dto) {
+    public ResponseEntity<UserDto> create(
+        @Valid @RequestBody UserDto dto
+    ) {
         return ResponseEntity.ok(dto);
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<String> getById(
+        @PathVariable UUID id
+    ) {
+        return ResponseEntity.ok("User ID: " + id);
+    }
+
+    @GetMapping
+    public ResponseEntity<String> search(
+        @RequestParam String name
+    ) {
+        return ResponseEntity.ok("Searching: " + name);
     }
 }
 ```
+🧠 **Resumen mental (clave)**
+Piensa en una petición HTTP así:
+``` text
+URL → (@PathVariable, @RequestParam)
+BODY → (@RequestBody)
+VALIDACIÓN → (@Valid)
+CONTROLADOR → (@RestController)
+RUTAS → (@RequestMapping + @GetMapping/PostMapping)
+```
+🚀 **Tip PRO**
+Una API bien diseñada siempre usa:
+- ✔ @RestController
+- ✔ Rutas claras (@RequestMapping)
+- ✔ DTOs con @RequestBody
+- ✔ Validación con @Valid
+- ✔ Parámetros bien separados (Path vs Query)
 
 ------------------------------------------------------------------------
 
