@@ -3,8 +3,9 @@
 ## [Control structures](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/learning/control_structures?tab=readme-ov-file)
 ## [Guía práctica de relaciones JPA en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-pr%C3%A1ctica-de-relaciones-JPA-en-Spring-Boot)
 ## [Dependencias comunes](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Dependencias-comunes-en-Spring-Boot)
-## [Password Encoder](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/PasswordEncoder-en-Spring-Boot)
-## [Guía Profesional: Autenticación con JWT en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-Profesional:-Autenticaci%C3%B3n-con-JWT-en-Spring-Boot)
+## Security
+- [Password Encoder](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/PasswordEncoder-en-Spring-Boot)
+- [Guía Profesional: Autenticación con JWT en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-Profesional:-Autenticaci%C3%B3n-con-JWT-en-Spring-Boot)
 ## Como borrar las tablas relacionadas con Spring boot
 - [Borrado en Dos Tablas Relacionadas con Spring Boot (Spring Data JPA)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Borrado-en-Dos-Tablas-Relacionadas-con-Spring-Boot-(Spring-Data-JPA))
 - [Borrado de Relaciones entre Tablas en Spring Boot (Spring Data JPA)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Borrado-de-Relaciones-entre-Tablas-en-Spring-Boot-(Spring-Data-JPA))
