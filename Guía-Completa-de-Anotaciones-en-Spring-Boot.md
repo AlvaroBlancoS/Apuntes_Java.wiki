@@ -303,10 +303,14 @@ public class UserController {
 ####   `@RequestMapping`
 🧠 **¿Qué es?**
 Define la ruta base de un controlador o endpoint.
+
 📌 **Se puede usar en:**
+
 - Clase → ruta base
 - Método → ruta específica
+
 Ejemplo:
+
 ``` java
 @RestController
 @RequestMapping("/users")
@@ -314,6 +318,7 @@ public class UserController {
 }
 ```
 👉 Todos los endpoints empiezan con /users
+
 ⚙️ **Opciones útiles**
 ``` java
 @RequestMapping(
@@ -372,6 +377,7 @@ public UserDto createUser(@RequestBody UserDto dto) {
 
 🧠 **¿Qué es?**
 Convierte el JSON del body en un objeto Java.
+
 🔄 **Flujo**
 ``` text
 JSON → Java (DTO)
@@ -476,16 +482,22 @@ public ResponseEntity<?> create(
 }
 ```
 🎯 **Qué hace**
+
 ✔ Ejecuta anotaciones como:
+
 - @NotNull
 - @Email
 - @Size
+
 ✔ Si falla:
+
 👉 Spring devuelve automáticamente **400 Bad Request**
 
 ⚠️ **Sin @Valid**
+
 - ❌ Las validaciones NO se ejecutan
 - ❌ Entran datos inválidos
+
 🧩 Ejemplo completo (todo junto)
 ``` java
 @RestController
