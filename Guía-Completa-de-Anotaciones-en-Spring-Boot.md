@@ -275,13 +275,21 @@ Controladores y endpoints.
 
 ### Anotaciones clave
 
--   `@RestController`
--   `@RequestMapping`
--   `@GetMapping`, `@PostMapping`
--   `@RequestBody`
--   `@PathVariable`
--   `@RequestParam`
--   `@Valid`
+####  `@RestController`
+🧠 **¿Qué es?**
+Define una clave  como **controlador REST**
+👉 Es una combinación de:
+- `@Controller`
+- `@ResponseBody`
+💡 Es decir: todos los métodos devuelven JSON automáticamente.
+Ejemplo: 
+-------------Aun no he terminado
+####   `@RequestMapping`
+####   `@GetMapping`, `@PostMapping`
+####   `@RequestBody`
+####   `@PathVariable`
+####   `@RequestParam`
+####   `@Valid`
 
 ### Ejemplo
 
