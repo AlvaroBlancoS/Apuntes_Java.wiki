@@ -3,6 +3,7 @@
 ## [Control structures](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/learning/control_structures?tab=readme-ov-file)
 ## [Guía práctica de relaciones JPA en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-pr%C3%A1ctica-de-relaciones-JPA-en-Spring-Boot)
 ## [Dependencias comunes](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Dependencias-comunes-en-Spring-Boot)
+## [Completa de Anotaciones en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-Completa-de-Anotaciones-en-Spring-Boot)
 ## Security
 - [Password Encoder](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/PasswordEncoder-en-Spring-Boot)
 - [Guía Profesional: Autenticación con JWT en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-Profesional:-Autenticaci%C3%B3n-con-JWT-en-Spring-Boot)
