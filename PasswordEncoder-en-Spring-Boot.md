@@ -1,6 +1,14 @@
 # 🔐 PasswordEncoder en Spring Boot
 
 Guía práctica y clara para entender cómo funciona `PasswordEncoder`, dónde usarlo y buenas prácticas en aplicaciones con Spring Boot.
+Antes que nada, es importante de agregar una dependencia:
+
+```xml
+<dependency>
+     <groupId>org.springframework.boot</groupId>
+     <artifactId>spring-boot-starter-security</artifactId>
+</dependency>
+```
 
 ---
 
