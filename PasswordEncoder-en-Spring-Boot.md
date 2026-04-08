@@ -203,8 +203,6 @@ private String password;
 
 ## ✔️ Validar en Service, no en Mapper
 
----
-
 # 🧠 Resumen
 
 * PasswordEncoder encripta y valida contraseñas
@@ -213,3 +211,113 @@ private String password;
 * matches() → validar login
 * Va en el Service, no en el Mapper
 * Nunca expongas passwords
+
+# 🔐 Configuración básica de SecurityConfig
+## 📌 ¿Para qué sirve este código?
+
+Esta clase configura Spring Security para:
+
+- Proveer un PasswordEncoder (para encriptar contraseñas)
+- Desactivar la seguridad de endpoints (modo desarrollo)
+
+```java
+@Configuration
+public class SecurityConfig {
+
+    @Bean
+    public PasswordEncoder passwordEncoder() {
+        return new BCryptPasswordEncoder();
+    }
+
+    @Bean
+    public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
+        http
+            .csrf(csrf -> csrf.disable())
+            .authorizeHttpRequests(auth -> auth
+                .anyRequest().permitAll()
+            );
+
+        return http.build();
+    }
+}
+```
+# 🔍 Explicación paso a paso
+
+## 🟢 @Configuration
+
+Indica que esta clase define configuración de Spring.
+
+## 🟢 @Bean PasswordEncoder
+```java
+@Bean
+public PasswordEncoder passwordEncoder() {
+    return new BCryptPasswordEncoder();
+}
+```
+✔ Crea un bean reutilizable en toda la aplicación ✔ Permite inyectar PasswordEncoder con **@Autowired** o **@RequiredArgsConstructor**
+
+## 🔐 ¿Para qué sirve?
+
+- Encriptar contraseñas → encode()
+- Verificar contraseñas → matches()
+
+## 🟢 SecurityFilterChain
+```java
+@Bean
+public SecurityFilterChain filterChain(HttpSecurity http)
+```
+✔ Define las reglas de seguridad HTTP ✔ Sustituye a la antigua configuración con **WebSecurityConfigurerAdapter**
+
+## 🔴 csrf().disable()
+
+```java
+http.csrf(csrf -> csrf.disable())
+```
+✔ Desactiva protección CSRF
+
+## 🧠 ¿Qué es CSRF?
+Ataques donde un usuario autenticado ejecuta acciones sin querer.
+## ⚠️ Importante
+- ✔ OK en APIs REST
+- ❌ No recomendado en aplicaciones con formularios web
+
+# 🟢 authorizeHttpRequests
+```java
+authorizeHttpRequests(auth -> auth
+    .anyRequest().permitAll()
+)
+```
+✔ Permite acceso a TODOS los endpoints ✔ Desactiva autenticación
+---
+
+# 🚀 Resultado final
+
+Con esta configuración:
+- ✔ No hay login obligatorio
+- ✔ Swagger funciona sin autenticación
+- ✔ Puedes usar PasswordEncoder
+- ❌ No hay seguridad en la API
+
+# 🧠 ¿Cuándo usar esta configuración?
+✅ Desarrollo
+- Probar endpoints
+- Usar Swagger
+- Implementar lógica sin seguridad
+
+# ❌ Producción
+- NO usar permitAll()
+- NO desactivar CSRF sin control´
+
+# 🔐 Evolución futura
+Más adelante deberías:
+- Implementar login con UserDetailsService
+- Usar PasswordEncoder.matches()
+- Añadir JWT
+- Proteger endpoints con roles
+
+# 🧠 Resumen
+- **@Configuration** → clase de configuración
+- **PasswordEncoder** → encriptar contraseñas
+- **SecurityFilterChain** → reglas de seguridad
+- **permitAll()** → API abierta
+- **csrf().disable()** → simplificación para APIs
