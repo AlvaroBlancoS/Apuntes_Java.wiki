@@ -281,10 +281,33 @@ Define una clave  como **controlador REST**
 👉 Es una combinación de:
 - `@Controller`
 - `@ResponseBody`
+
 💡 Es decir: todos los métodos devuelven JSON automáticamente.
+
 Ejemplo: 
--------------Aun no he terminado
+``` java
+@RestController
+public class UserController {
+
+    @GetMapping("/hello")
+    public String hello() {
+        return "Hola mundo";
+    }
+}
+```
+🎯 **Qué hace realmente**
+- ✔ Recibe peticiones HTTP
+- ✔ Devuelve respuestas en JSON (o texto)
+- ✔ Es el punto de entrada de tu API
+
 ####   `@RequestMapping`
+🧠 **¿Qué es?**
+Define la ruta base de un controlador o endpoint.
+📌 **Se puede usar en:**
+- Clase → ruta base
+- Método → ruta específica
+
+------------------Está sin terminar---------------------
 ####   `@GetMapping`, `@PostMapping`
 ####   `@RequestBody`
 ####   `@PathVariable`
