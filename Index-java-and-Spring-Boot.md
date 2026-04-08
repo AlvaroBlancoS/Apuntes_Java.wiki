@@ -5,8 +5,9 @@
 ## [Dependencias comunes](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Dependencias-comunes-en-Spring-Boot)
 ## [Password Encoder](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/PasswordEncoder-en-Spring-Boot)
 ## [Guía Profesional: Autenticación con JWT en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-Profesional:-Autenticaci%C3%B3n-con-JWT-en-Spring-Boot)
-## [Borrado en Dos Tablas Relacionadas con Spring Boot (Spring Data JPA)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Borrado-en-Dos-Tablas-Relacionadas-con-Spring-Boot-(Spring-Data-JPA))
-## [Borrado de Relaciones entre Tablas en Spring Boot (Spring Data JPA)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Borrado-de-Relaciones-entre-Tablas-en-Spring-Boot-(Spring-Data-JPA))
+## Como borrar las tablas relacionadas con Spring boot
+- [Borrado en Dos Tablas Relacionadas con Spring Boot (Spring Data JPA)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Borrado-en-Dos-Tablas-Relacionadas-con-Spring-Boot-(Spring-Data-JPA))
+- [Borrado de Relaciones entre Tablas en Spring Boot (Spring Data JPA)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Borrado-de-Relaciones-entre-Tablas-en-Spring-Boot-(Spring-Data-JPA))
 ## Uso de excepciones personalizados
 - [Guía de Manejo de Errores en Spring Boot nivel básico](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-de-Manejo-de-Errores-en-Spring-Boot-nivel-b%C3%A1sico)
 - [Manejo de Excepciones Personalizadas con Messages Properties](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Manejo-de-Excepciones-Personalizadas-con-Messages-Properties)
