@@ -7,6 +7,8 @@
 ## Security
 - [Password Encoder](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/PasswordEncoder-en-Spring-Boot)
 - [Guía Profesional: Autenticación con JWT en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-Profesional:-Autenticaci%C3%B3n-con-JWT-en-Spring-Boot)
+## Feign Client
+- [Feign Client- La ruta y el tipo de dato esperado](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/feign_client/User/src/main/java/springboot/feignclient/user/client)
 ## Como borrar las tablas relacionadas con Spring boot
 - [Borrado en Dos Tablas Relacionadas con Spring Boot (Spring Data JPA)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Borrado-en-Dos-Tablas-Relacionadas-con-Spring-Boot-(Spring-Data-JPA))
 - [Borrado de Relaciones entre Tablas en Spring Boot (Spring Data JPA)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Borrado-de-Relaciones-entre-Tablas-en-Spring-Boot-(Spring-Data-JPA))
