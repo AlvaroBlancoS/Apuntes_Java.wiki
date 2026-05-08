@@ -10,6 +10,9 @@
 ## Feign Client
 - [Feign Client- La ruta y el tipo de dato esperado](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/feign_client/User/src/main/java/springboot/feignclient/user/client)
 - [Estructura de los pom.xml y feign client](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/feign_client)
+## Rest template
+- [RestTemplate entre User y Mail](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/rest_template/User/src/main/java/springboot/resttemplate/user/client)
+
 ## Como borrar las tablas relacionadas con Spring boot
 - [Borrado en Dos Tablas Relacionadas con Spring Boot (Spring Data JPA)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Borrado-en-Dos-Tablas-Relacionadas-con-Spring-Boot-(Spring-Data-JPA))
 - [Borrado de Relaciones entre Tablas en Spring Boot (Spring Data JPA)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Borrado-de-Relaciones-entre-Tablas-en-Spring-Boot-(Spring-Data-JPA))
