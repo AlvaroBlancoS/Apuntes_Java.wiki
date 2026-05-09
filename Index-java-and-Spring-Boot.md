@@ -22,6 +22,10 @@
 - [Manejo de Excepciones con Enum (Sin Properties)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Manejo-de-Excepciones-con-Enum-(Sin-Properties))
 - [Manejo Global de Excepciones y Validaciones en Controladores](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Manejo-Global-de-Excepciones-y-Validaciones-en-Controladores)
 
+# OffsetDateTime o LocalDateTime
+- [OffsetDateTime](https://github.com/AlvaroBlancoS/Apuntes_Java/blob/spring_boot/rest_template/Mail/src/main/java/springboot/resttemplate/mail/entity/README.md)
+- [LocalDateTime](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/rest_template/User/src/main/java/springboot/resttemplate/user/entity)
+
 # GUIA VISUAL STUDIO CODE
 
 - [Documentación: Configuración de launch.json y tasks.json en VS Code (Spring Boot Microservicios)](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/feign_client/.vscode)
