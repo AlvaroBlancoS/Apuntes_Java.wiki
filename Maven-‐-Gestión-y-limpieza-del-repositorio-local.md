@@ -1,6 +1,4 @@
-# Maven - Gestión y limpieza del repositorio local
-
-## Introducción
+# Introducción
 
 Maven utiliza un repositorio local para almacenar todas las dependencias descargadas de los proyectos Java.
 
