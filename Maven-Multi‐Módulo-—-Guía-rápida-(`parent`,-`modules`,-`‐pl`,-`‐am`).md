@@ -144,12 +144,12 @@ Hace que Maven construya también las dependencias necesarias.
 Ejemplo:
 
 ```text
-commons
-   ↑
-api
-   ↑
 web
+├── api
+└── common
 ```
+
+
 
 Si ejecutas:
 
