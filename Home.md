@@ -8,5 +8,6 @@ Welcome to the Apuntes_Java wiki!
 # Base de datos
 ## [Lista de las tablas](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Lista-de-las-tablas)
 ## [Sumando y Extrayendo Categorías](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/SQL-Condicional:-Sumando-y-Extrayendo-Categor%C3%ADas)
+## [Insert Into sencillo](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Insert-Into-sencillo)
 
 
