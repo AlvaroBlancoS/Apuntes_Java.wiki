@@ -2,8 +2,9 @@
 
 ## Para novatos
 ### - Uso de MAP
-#### 1- [Recorrer un Map](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Recorrer-un-Map)
-#### 2- [Resumen de recorrer un map](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Resumen-de-recorrer-un-Map)
+#### 1- [Almacenamiento temporal](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Almacenamiento-temporal-con-Map-en-Java)
+#### 2- [Recorrer un Map](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Recorrer-un-Map)
+#### 3- [Resumen de recorrer un map](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Resumen-de-recorrer-un-Map)
 
 ## [Control structures](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/learning/control_structures?tab=readme-ov-file)
 ## [Guía práctica de relaciones JPA en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-pr%C3%A1ctica-de-relaciones-JPA-en-Spring-Boot)
