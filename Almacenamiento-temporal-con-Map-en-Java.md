@@ -1,5 +1,3 @@
-# Almacenamiento temporal con `Map` en Java
-
 ## Introducción
 
 Un `Map` permite almacenar información en memoria asociando una
