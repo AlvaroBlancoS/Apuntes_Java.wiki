@@ -2,6 +2,7 @@
 
 ## Para novatos
 ### - Uso de MAP
+#### 1- [LinkedHashMap, LinkedHasMap y TreeMap](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/HashMap,-LinkedHashMap-y-TreeMap-en-Java)
 #### 1- [Almacenamiento temporal](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Almacenamiento-temporal-con-Map-en-Java)
 #### 2- [Recorrer un Map](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Recorrer-un-Map)
 #### 3- [Resumen de recorrer un map](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Resumen-de-recorrer-un-Map)
