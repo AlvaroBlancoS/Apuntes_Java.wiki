@@ -3,9 +3,11 @@
 ## Para novatos
 ### - Uso de MAP
 #### 1- [LinkedHashMap, LinkedHasMap y TreeMap](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/HashMap,-LinkedHashMap-y-TreeMap-en-Java)
-#### 1- [Almacenamiento temporal](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Almacenamiento-temporal-con-Map-en-Java)
-#### 2- [Recorrer un Map](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Recorrer-un-Map)
-#### 3- [Resumen de recorrer un map](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Resumen-de-recorrer-un-Map)
+#### 2- [Almacenamiento temporal](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Almacenamiento-temporal-con-Map-en-Java)
+#### 3- [Recorrer un Map](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Recorrer-un-Map)
+#### 4- [Resumen de recorrer un map](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Resumen-de-recorrer-un-Map)
+### - Uso de ArrayList
+#### 1- [Recorrer un ArrayList](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Recorrer-un-arrayList-en-Java)
 
 ## [Control structures](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/learning/control_structures?tab=readme-ov-file)
 ## [Guía práctica de relaciones JPA en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-pr%C3%A1ctica-de-relaciones-JPA-en-Spring-Boot)
