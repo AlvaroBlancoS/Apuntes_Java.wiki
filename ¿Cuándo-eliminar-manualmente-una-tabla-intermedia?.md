@@ -1,6 +1,4 @@
-# Spring Boot + JPA - ¿Cuándo eliminar manualmente una tabla intermedia?
-
-## Introducción
+# Introducción
 
 En una base de datos relacional es muy habitual encontrar una relación **Muchos a Muchos (Many-to-Many)**.
 
