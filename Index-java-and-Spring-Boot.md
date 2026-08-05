@@ -35,6 +35,9 @@
 - [OffsetDateTime](https://github.com/AlvaroBlancoS/Apuntes_Java/blob/spring_boot/rest_template/Mail/src/main/java/springboot/resttemplate/mail/entity/README.md)
 - [LocalDateTime](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/rest_template/User/src/main/java/springboot/resttemplate/user/entity)
 
+# Sobre la tabla intermedia
+- [¿Cuándo eliminar manualmente una tabla intermedia?](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/%C2%BFCu%C3%A1ndo-eliminar-manualmente-una-tabla-intermedia%3F)
+
 # GUIA VISUAL STUDIO CODE
 
 - [Documentación: Configuración de launch.json y tasks.json en VS Code (Spring Boot Microservicios)](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/feign_client/.vscode)
