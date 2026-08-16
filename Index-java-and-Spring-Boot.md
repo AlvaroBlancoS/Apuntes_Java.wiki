@@ -8,7 +8,7 @@
 #### 4- [Resumen de recorrer un map](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Resumen-de-recorrer-un-Map)
 ### - Uso de ArrayList
 #### 1- [Recorrer un ArrayList](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Recorrer-un-arrayList-en-Java)
-
+## [Relaciones-JPA:-OneToOne,-OneToMany,-ManyToOne-y-ManyToMan](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Relaciones-JPA:-OneToOne,-OneToMany,-ManyToOne-y-ManyToMan)
 ## [Control structures](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/learning/control_structures?tab=readme-ov-file)
 ## [Guía práctica de relaciones JPA en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-pr%C3%A1ctica-de-relaciones-JPA-en-Spring-Boot)
 ## [Dependencias comunes](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Dependencias-comunes-en-Spring-Boot)
