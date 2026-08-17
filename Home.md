@@ -7,4 +7,6 @@ Welcome to the Apuntes_Java wiki!
 ## [Maven Multi‐Módulo — Guía rápida (`parent`, `modules`, `‐pl`, `‐am`)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Maven-Multi%E2%80%90M%C3%B3dulo-%E2%80%94-Gu%C3%ADa-r%C3%A1pida-(%60parent%60,-%60modules%60,-%60%E2%80%90pl%60,-%60%E2%80%90am%60))
 # Base de datos
 ## [Base de datos](https://github.com/AlvaroBlancoS/EjemplosBD/wiki)
+# Guia de flyway
+## [Modificar una tabla o migrar datos a una tabla nueva](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Modificar-una-tabla-o-migrar-datos-a-una-tabla-nueva)
 
