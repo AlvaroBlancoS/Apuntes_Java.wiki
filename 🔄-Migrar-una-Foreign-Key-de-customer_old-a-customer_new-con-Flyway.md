@@ -622,6 +622,6 @@ Después:
                        └──────────────┘
 ```
 
-### 🧠 Frase final para tu wiki
+### 🧠 En otras palabras:
 
 > **No estoy migrando los datos de `product`. Estoy cambiando la relación de su Foreign Key y renombrando la columna.**
