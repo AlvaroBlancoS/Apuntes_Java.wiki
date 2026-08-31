@@ -1,5 +1,4 @@
-# Flyway + PostgreSQL: eliminar una columna de forma segura
-
+# Introducción
 > 🧠 **Guía rápida para personas con TDAH**
 >
 > Si solo recuerdas una cosa, recuerda esto:
@@ -10,7 +9,7 @@
 
 ---
 
-## 1. El problema
+# 1. El problema
 
 Tenemos una tabla con una columna `old_code` que ya no se necesita:
 
