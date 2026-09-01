@@ -142,7 +142,8 @@ Esto sería normalmente redundante.
 Cuando hacemos:
 
 ```sql
-DROP COLUMN old_code;
+ALTER TABLE customer
+DROP COLUMN IF EXISTS old_code;
 ```
 
 PostgreSQL elimina:
