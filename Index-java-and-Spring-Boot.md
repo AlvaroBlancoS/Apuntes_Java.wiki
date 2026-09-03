@@ -40,6 +40,9 @@
 # Sobre la tabla intermedia
 - [¿Cuándo eliminar manualmente una tabla intermedia?](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/%C2%BFCu%C3%A1ndo-eliminar-manualmente-una-tabla-intermedia%3F)
 
+# Configuración de flyway
+- 1. [Auto de Hibernate y Flyway](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/ddl%E2%80%90auto-de-Hibernate-y-Flyway)
+
 # GUIA VISUAL STUDIO CODE
 
 - [Documentación: Configuración de launch.json y tasks.json en VS Code (Spring Boot Microservicios)](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/feign_client/.vscode)
