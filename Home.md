@@ -15,5 +15,5 @@ Welcome to the Apuntes_Java wiki!
 ## [Eliminar una columna de forma segura](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Eliminar-una-columna-de-forma-segura)
 
 # GUÍA DevOps
-- [Azure AD y Azure Blob Storage](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Azure-AD-y-Azure-Blob-Storage)
+- [Azure AD y Azure Blob Storage](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/%F0%9F%94%91-Azure-AD-y-%F0%9F%97%84%EF%B8%8F-Azure-Blob-Storage)
 - [AWS IAM y AWS S3](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Azure-AD-y-Azure-Blob-Storage)
