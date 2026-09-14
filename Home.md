@@ -13,3 +13,7 @@ Welcome to the Apuntes_Java wiki!
 ## [Eliminar customer-old de forma segura con flyway](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/%F0%9F%97%91%EF%B8%8F-Eliminar-%60customer_old%60-de-forma-segura-con-Flyway)
 ## [Crear una clave UNIQUE cuando existen duplicados](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Crear-una-clave-UNIQUE-cuando-existen-duplicados)
 ## [Eliminar una columna de forma segura](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Eliminar-una-columna-de-forma-segura)
+
+# GUÍA DevOps
+- [Azure AD y Azure Blob Storage](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Azure-AD-y-Azure-Blob-Storage)
+- [AWS IAM y AWS S3](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Azure-AD-y-Azure-Blob-Storage)
