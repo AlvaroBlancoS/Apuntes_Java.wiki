@@ -18,6 +18,7 @@
 ## Security
 - [Password Encoder](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/PasswordEncoder-en-Spring-Boot)
 - [Guía Profesional: Autenticación con JWT en Spring Boot](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Gu%C3%ADa-Profesional:-Autenticaci%C3%B3n-con-JWT-en-Spring-Boot)
+- [Guía práctica de token](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/token#gu%C3%ADa-r%C3%A1pida-del-token)
 ## Feign Client
 - [Feign Client- La ruta y el tipo de dato esperado](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/feign_client/User/src/main/java/springboot/feignclient/user/client)
 - [Estructura de los pom.xml y feign client](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/feign_client)
