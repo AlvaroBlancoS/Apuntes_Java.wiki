@@ -20,3 +20,8 @@ Welcome to the Apuntes_Java wiki!
 
 # Datos interesante
 ## [¿Qué está usando el puerto 8080? (PowerShell)](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/%C2%BFQu%C3%A9-est%C3%A1-usando-el-puerto-8080%3F-(PowerShell))
+
+# GUIA VISUAL STUDIO CODE
+- [Documentación: Configuración de launch.json y tasks.json en VS Code (Spring Boot Microservicios)](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/spring_boot/feign_client/.vscode)
+- [Documentación: Seleccionar la base de datos ](https://github.com/AlvaroBlancoS/Apuntes_Java/tree/configuration/profiles/selected_db)
+- [Java en VS Code: comandos útiles y solución de problemas](https://github.com/AlvaroBlancoS/Apuntes_Java/wiki/Java-en-VS-Code:-comandos-%C3%BAtiles-y-soluci%C3%B3n-de-problemas)
