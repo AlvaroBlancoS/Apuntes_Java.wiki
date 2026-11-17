@@ -203,6 +203,11 @@ Compila las pruebas pero no las ejecuta.
 ```bash
 mvn clean install -DskipTests
 ```
+Otra opción es compilar y ejecutar pruebas excepto uno
+
+```bash
+mvn clean install '-Dtest=*,!ExampleTest'
+```
 
 ## Omitir completamente tests
 
