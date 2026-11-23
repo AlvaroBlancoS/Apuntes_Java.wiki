@@ -209,6 +209,12 @@ Otra opción es compilar y ejecutar pruebas excepto uno
 mvn clean install '-Dtest=*,!ExampleTest'
 ```
 
+También se puede agregar dos o más test para que no se ejecuten
+
+```bash
+mvn clean install '-Dtest=*,!ExampleTest,!Example2Test'
+```
+
 ## Omitir completamente tests
 
 No compila ni ejecuta pruebas.
